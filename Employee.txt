@@ -1,0 +1,2 @@
+1,Ronak,2000000,computer,rajkot
+4,divy,340000,ce,rajkot
